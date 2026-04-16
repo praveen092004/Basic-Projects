@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: gray;
+}
+
+.card {
+    background-color: white;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 50%;
+}
+
+.inner-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.inner-card input {
+    width: 100%;
+    padding: 0.5rem;
+    
+}
